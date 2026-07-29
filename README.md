@@ -1,13 +1,6 @@
-# First KiCad PCB Design
-
-## Description
-This is my first PCB design created using KiCad.
-
-## Skills Learned
-- Schematic Design
-- PCB Layout
-- Component Placement
-- Track Routing
-
-## Tools
-- KiCad
+Project overview
+Circuit image
+PCB layout image
+3D render
+Components used
+Learning outcomes
